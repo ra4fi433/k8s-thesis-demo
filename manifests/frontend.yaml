@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:alpine
+          image: ghcr.io/ra4fi433/k8s-demo:f0158b1e09200f2be5b48f5336a7d991a54cda23
           ports:
             - containerPort: 80
 ---
